@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Исследуйте историю Казахстана: эпохи, ханы, личности, события и культурное наследие."
+    />
+    <title>История Казахстана сквозь века — QAZAQ HISTORY</title>
+    <link rel="stylesheet" href="/css/variables.css" />
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <link rel="stylesheet" href="/css/museum.css" />
+    <link rel="stylesheet" href="/css/premium.css" />
+  </head>
+  <body>
+    <a href="#mainContent" class="skip-link">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="/index.html"
+          ><span class="brand-mark">✦</span
+          ><span>QAZAQ<small>HISTORY MUSEUM</small></span></a
+        ><button
+          id="menuToggle"
+          class="btn menu-toggle"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Открыть меню"
+        >
+          ☰
+        </button>
+        <nav id="mainNav" class="nav-links" aria-label="Основная навигация">
+          <a href="/catalog.html?type=eras">Эпохи</a
+          ><a href="/khans.html">Ханы</a
+          ><a href="/catalog.html?type=persons">Личности</a
+          ><a href="/catalog.html?type=events">События</a
+          ><a href="/catalog.html?type=exhibits">Коллекция</a
+          ><a href="/timeline.html">Хронология</a><a href="/map.html">Карта</a
+          ><a href="/routes.html">Маршруты</a><a href="/quiz.html">Тесты</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="btn" aria-label="Переключить тему">
+            ◐</button
+          ><a id="accountLink" class="btn" href="/login.html">Войти</a>
+        </div>
+      </div>
+    </header>
+    <main id="mainContent">
+      <section class="hero">
+        <div class="container hero-layout">
+          <div class="hero-copy">
+            <span class="eyebrow">ЦИФРОВОЙ МУЗЕЙ · КАЗАХСТАН</span>
+            <h1>История<br />Казахстана<br /><em>сквозь века</em></h1>
+            <p>
+              Исследуйте государства, ханов, личности, события и культурное
+              наследие Казахстана
+            </p>
+            <div class="hero-actions">
+              <a class="btn primary" href="/catalog.html?type=eras"
+                >Начать путешествие ↗</a
+              ><a class="btn" href="/timeline.html">Открыть хронологию</a>
+            </div>
+            <div class="hero-note">
+              ОТ ДРЕВНИХ КУЛЬТУР ДО НЕЗАВИСИМОГО ГОСУДАРСТВА
+            </div>
+          </div>
+          <a class="hero-art" href="/detail.html?type=exhibits&slug=saka-armour"
+            ><img
+              src="/assets/images/exhibits/saka-armour.webp"
+              srcset="
+                /assets/images/exhibits/saka-armour-480.webp  480w,
+                /assets/images/exhibits/saka-armour.webp     1050w
+              "
+              sizes="(max-width:768px) 100vw, 600px"
+              fetchpriority="high"
+              decoding="async"
+              width="1050"
+              height="1400"
+              alt="Музейная реконструкция одежды сакского правителя в Национальном музее Казахстана"
+            />
+            <div class="hero-art-caption">
+              <span>НАСЛЕДИЕ ВЕЛИКОЙ СТЕПИ</span
+              ><strong>Сакское наследие</strong
+              ><small
+                >Музейная реконструкция · фото Muzaffar Turgunov · CC0 · открыть
+                ↗</small
+              >
+            </div></a
+          >
+        </div>
+      </section>
+      <div class="container">
+        <div class="stats museum-stats">
+          <div class="stat">
+            <strong id="statEras">—</strong><span>исторических периодов</span>
+          </div>
+          <div class="stat">
+            <strong id="statPersons">—</strong><span>личностей</span>
+          </div>
+          <div class="stat">
+            <strong id="statEvents">—</strong><span>событий</span>
+          </div>
+          <div class="stat">
+            <strong id="statExhibits">—</strong
+            ><span>материалов коллекции</span>
+          </div>
+        </div>
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">01 / ИССЛЕДОВАТЬ</span>
+              <h2>У каждой эпохи — своя история</h2>
+            </div>
+            <div class="searchbox">
+              <label class="sr-only" for="globalSearch"
+                >Поиск по всему музею</label
+              ><input
+                id="globalSearch"
+                class="field"
+                placeholder="Найти в музее…"
+                autocomplete="off"
+              />
+              <div
+                id="searchResults"
+                class="search-results"
+                aria-live="polite"
+              ></div>
+            </div>
+          </div>
+          <div id="featured" class="grid"><div class="skeleton"></div></div>
+          <p>
+            <a class="text-link" href="/catalog.html?type=eras">Все эпохи →</a>
+          </p>
+        </section>
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">02 / ГОСУДАРСТВЕННОСТЬ</span>
+              <h2>Ханы Казахского ханства</h2>
+            </div>
+            <a class="text-link" href="/khans.html">Все ханы →</a>
+          </div>
+          <div id="homeKhans" class="grid"></div>
+        </section>
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">03 / ЛЮДИ И ИДЕИ</span>
+              <h2>Личности, изменившие историю</h2>
+            </div>
+            <a class="text-link" href="/catalog.html?type=persons"
+              >Все личности →</a
+            >
+          </div>
+          <div id="homePersons" class="grid"></div>
+        </section>
+        <section class="section">
+          <span class="eyebrow">04 / ОТКРЫТИЕ ДНЯ</span>
+          <h2>Сегодня в вашем музее</h2>
+          <p class="muted">
+            Ежедневная подборка события, личности и экспоната для изучения.
+          </p>
+          <div id="daily" class="grid"></div>
+        </section>
+        <section class="map-teaser panel">
+          <div>
+            <span class="eyebrow">ИСТОРИЯ НА КАРТЕ</span>
+            <h2>Места, которые помнят</h2>
+            <p>
+              Города Шёлкового пути, древние поселения и памятники. Начните
+              исследование с точки на карте.
+            </p>
+            <a class="btn primary" href="/map.html"
+              >Открыть интерактивную карту ↗</a
+            >
+          </div>
+          <div class="map-motif" aria-hidden="true">
+            ✦<span>ТУРКЕСТАН · ТАРАЗ · ОТРАР</span>
+          </div>
+        </section>
+        <section class="section">
+          <div class="section-head">
+            <div>
+              <span class="eyebrow">05 / ПУТЕШЕСТВИЕ</span>
+              <h2>Исторические маршруты</h2>
+            </div>
+            <a class="text-link" href="/routes.html">Все маршруты →</a>
+          </div>
+          <div id="homeRoutes" class="grid"></div>
+        </section>
+        <section class="section">
+          <h2>Популярные материалы</h2>
+          <div id="popular" class="grid"></div>
+        </section>
+        <section class="panel quiz-teaser">
+          <div>
+            <span class="eyebrow">ПРОВЕРЬТЕ СЕБЯ</span>
+            <h2>Что вы знаете о Казахстане?</h2>
+            <p>
+              Восемь тематических тестов с объяснениями и материалами для
+              повторения.
+            </p>
+          </div>
+          <a class="btn primary" href="/quiz.html">Выбрать тест →</a>
+        </section>
+      </div>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="/index.html">QAZAQ HISTORY</a>
+        <p>
+          Виртуальный музей истории Казахстана.<br />Исследуйте прошлое,
+          обращаясь к источникам.<br />
+          Учебный проект. Автор: Садвакасов Ермек.
+        </p>
+        <a href="/profile.html">Мой музей →</a>
+      </div>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/theme.js"></script>
+    <script type="module" src="/js/navigation.js"></script>
+    <script type="module" src="/js/main.js"></script>
+    <script type="module" src="/js/search.js"></script>
+  </body>
+</html>

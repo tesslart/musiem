@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Исследуйте историю Казахстана: эпохи, ханы, личности, события и культурное наследие."
+    />
+    <title>Админ-панель — QAZAQ HISTORY</title>
+    <link rel="stylesheet" href="/css/variables.css" />
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <link rel="stylesheet" href="/css/museum.css" />
+    <link rel="stylesheet" href="/css/premium.css" />
+  </head>
+  <body>
+    <a href="#mainContent" class="skip-link">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="/index.html"
+          ><span class="brand-mark">✦</span
+          ><span>QAZAQ<small>HISTORY MUSEUM</small></span></a
+        ><button
+          id="menuToggle"
+          class="btn menu-toggle"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Открыть меню"
+        >
+          ☰
+        </button>
+        <nav id="mainNav" class="nav-links" aria-label="Основная навигация">
+          <a href="/catalog.html?type=eras">Эпохи</a
+          ><a href="/khans.html">Ханы</a
+          ><a href="/catalog.html?type=persons">Личности</a
+          ><a href="/catalog.html?type=events">События</a
+          ><a href="/catalog.html?type=exhibits">Коллекция</a
+          ><a href="/timeline.html">Хронология</a><a href="/map.html">Карта</a
+          ><a href="/routes.html">Маршруты</a><a href="/quiz.html">Тесты</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="btn" aria-label="Переключить тему">
+            ◐</button
+          ><a id="accountLink" class="btn" href="/login.html">Войти</a>
+        </div>
+      </div>
+    </header>
+    <main id="mainContent" class="container">
+      <section class="page-hero">
+        <span class="eyebrow">УПРАВЛЕНИЕ МУЗЕЕМ</span>
+        <h1>Админ-панель</h1>
+        <div id="adminStats" class="stats"></div>
+        <details class="panel">
+          <summary>Популярные страницы</summary>
+          <div id="adminPopular"></div>
+        </details>
+      </section>
+      <section class="section admin-layout">
+        <aside class="panel admin-menu">
+          <strong>Разделы</strong
+          ><button class="btn" data-admin-type="eras">Эпохи</button
+          ><button class="btn" data-admin-type="persons" data-khans="true">
+            Ханы</button
+          ><button class="btn" data-admin-type="persons">Личности</button
+          ><button class="btn" data-admin-type="events">События</button
+          ><button class="btn" data-admin-type="exhibits">Экспонаты</button
+          ><button class="btn" data-admin-type="locations">Карта</button
+          ><button class="btn" data-admin-type="sources">Источники</button
+          ><button class="btn" data-admin-type="quizzes">Викторины</button
+          ><button class="btn" data-admin-type="routes">Маршруты</button
+          ><button class="btn" data-admin-type="users">Пользователи</button
+          ><a class="text-link" href="/profile.html">Мой профиль →</a>
+        </aside>
+        <div class="admin-content">
+          <label
+            >Поиск по разделу<input
+              id="adminSearch"
+              class="field"
+              placeholder="Название или имя"
+          /></label>
+          <div id="adminList" class="panel"></div>
+          <div class="pagination">
+            <button id="previous" class="btn">← Назад</button
+            ><span id="pageNumber" aria-live="polite">Страница 1</span
+            ><button id="next" class="btn">Далее →</button>
+          </div>
+          <form id="adminForm" class="panel form"></form>
+        </div>
+      </section>
+    </main>
+    <dialog id="deleteDialog">
+      <h2>Удалить запись?</h2>
+      <p id="deleteText"></p>
+      <div class="hero-actions">
+        <button id="confirmDelete" class="btn danger">Удалить</button>
+        <form method="dialog"><button class="btn">Отмена</button></form>
+      </div>
+    </dialog>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="/index.html">QAZAQ HISTORY</a>
+        <p>
+          Виртуальный музей истории Казахстана.<br />Исследуйте прошлое,
+          обращаясь к источникам.<br />
+          Учебный проект. Автор: Садвакасов Ермек.
+        </p>
+        <a href="/profile.html">Мой музей →</a>
+      </div>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/theme.js"></script>
+    <script type="module" src="/js/navigation.js"></script>
+    <script type="module" src="/js/admin.js"></script>
+  </body>
+</html>

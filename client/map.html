@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Исследуйте историю Казахстана: эпохи, ханы, личности, события и культурное наследие."
+    />
+    <title>Карта — QAZAQ HISTORY</title>
+    <link rel="stylesheet" href="/css/variables.css" />
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <link rel="stylesheet" href="/css/museum.css" />
+    <link
+      rel="stylesheet"
+      href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+      crossorigin=""
+    />
+    <script
+      defer
+      src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+      crossorigin=""
+    ></script>
+    <link rel="stylesheet" href="/css/premium.css" />
+  </head>
+  <body>
+    <a href="#mainContent" class="skip-link">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="/index.html"
+          ><span class="brand-mark">✦</span
+          ><span>QAZAQ<small>HISTORY MUSEUM</small></span></a
+        ><button
+          id="menuToggle"
+          class="btn menu-toggle"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Открыть меню"
+        >
+          ☰
+        </button>
+        <nav id="mainNav" class="nav-links" aria-label="Основная навигация">
+          <a href="/catalog.html?type=eras">Эпохи</a
+          ><a href="/khans.html">Ханы</a
+          ><a href="/catalog.html?type=persons">Личности</a
+          ><a href="/catalog.html?type=events">События</a
+          ><a href="/catalog.html?type=exhibits">Коллекция</a
+          ><a href="/timeline.html">Хронология</a><a href="/map.html">Карта</a
+          ><a href="/routes.html">Маршруты</a><a href="/quiz.html">Тесты</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="btn" aria-label="Переключить тему">
+            ◐</button
+          ><a id="accountLink" class="btn" href="/login.html">Войти</a>
+        </div>
+      </div>
+    </header>
+    <main id="mainContent" class="container">
+      <section class="page-hero">
+        <span class="eyebrow">ГЕОГРАФИЯ НАСЛЕДИЯ</span>
+        <h1>Места, которые помнят</h1>
+        <p class="muted">
+          Исследуйте памятники и города. Приблизительные точки отмечены в
+          описаниях материалов.
+        </p>
+        <form id="mapFilters" class="filters" aria-label="Фильтры карты"></form>
+      </section>
+      <div class="map-legend" aria-label="Легенда">
+        <span>Проверенные координаты</span
+        ><span>Места без координат доступны в карточках ниже</span>
+      </div>
+      <div class="map-shell">
+        <div id="historyMap" aria-label="Историческая карта"></div>
+      </div>
+      <section class="section">
+        <div id="mapPlaces" class="grid"></div>
+        <div class="pagination">
+          <button id="previous" class="btn">← Назад</button
+          ><span id="pageNumber" aria-live="polite">Страница 1</span
+          ><button id="next" class="btn">Далее →</button>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="/index.html">QAZAQ HISTORY</a>
+        <p>
+          Виртуальный музей истории Казахстана.<br />Исследуйте прошлое,
+          обращаясь к источникам.<br />
+          Учебный проект. Автор: Садвакасов Ермек.
+        </p>
+        <a href="/profile.html">Мой музей →</a>
+      </div>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/theme.js"></script>
+    <script type="module" src="/js/navigation.js"></script>
+    <script type="module" src="/js/map.js"></script>
+  </body>
+</html>

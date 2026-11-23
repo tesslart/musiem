@@ -1,0 +1,104 @@
+/* Only the login page: keep the shared museum styles unchanged. */
+.auth-page {
+  max-width: 1080px;
+  padding-block: 48px 64px;
+}
+.study-mode {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(250px, 300px);
+  align-items: center;
+  gap: 32px;
+  padding: 32px;
+  margin-bottom: 24px;
+}
+.study-mode-copy {
+  min-width: 0;
+}
+.study-mode-copy h2 {
+  margin: 14px 0 12px;
+  font-size: clamp(26px, 3vw, 34px);
+  line-height: 1.2;
+}
+.study-mode-copy p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.75;
+  max-width: 60ch;
+}
+.study-mode-actions {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.study-mode-actions .btn {
+  width: 100%;
+  min-height: 48px;
+  white-space: normal;
+  line-height: 1.4;
+  padding: 12px 16px;
+}
+.study-mode-actions .study-mode-reset {
+  min-height: 44px;
+  background: transparent;
+  border-color: transparent;
+  color: var(--muted);
+  font-size: 13px;
+}
+.study-mode-actions .study-mode-reset:hover {
+  color: var(--text);
+  background: var(--surface-2);
+  box-shadow: none;
+}
+.auth-forms {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+.auth-forms .form {
+  min-width: 0;
+  padding: 28px;
+  gap: 18px;
+  align-content: start;
+}
+.auth-forms h1,
+.auth-forms h2 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 4px;
+}
+.auth-forms p {
+  margin: 0;
+  font-size: 14px;
+}
+.auth-forms label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+}
+.auth-forms .field {
+  width: 100%;
+  min-width: 0;
+}
+.auth-forms .form > .btn {
+  min-height: 48px;
+  margin-top: 4px;
+}
+@media (max-width: 760px) {
+  .auth-page {
+    padding-block: 28px 40px;
+  }
+  .study-mode {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+    padding: 24px;
+    margin-bottom: 20px;
+  }
+  .auth-forms {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .auth-forms .form {
+    padding: 24px;
+  }
+}

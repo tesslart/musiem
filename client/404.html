@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>404 — Qazaq History</title>
+    <link rel="stylesheet" href="/css/variables.css" />
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <link rel="stylesheet" href="/css/museum.css" />
+    <link rel="stylesheet" href="/css/premium.css" />
+  </head>
+  <body>
+    <a href="#mainContent" class="skip-link">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="/index.html"
+          ><span class="brand-mark">✦</span
+          ><span>QAZAQ<small>HISTORY MUSEUM</small></span></a
+        ><button
+          id="menuToggle"
+          class="btn menu-toggle"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Открыть меню"
+        >
+          ☰
+        </button>
+        <nav id="mainNav" class="nav-links" aria-label="Основная навигация">
+          <a href="/catalog.html?type=eras">Эпохи</a
+          ><a href="/khans.html">Ханы</a
+          ><a href="/catalog.html?type=persons">Личности</a
+          ><a href="/catalog.html?type=events">События</a
+          ><a href="/catalog.html?type=exhibits">Коллекция</a
+          ><a href="/timeline.html">Хронология</a><a href="/map.html">Карта</a
+          ><a href="/routes.html">Маршруты</a><a href="/quiz.html">Тесты</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="btn" aria-label="Переключить тему">
+            ◐</button
+          ><a id="accountLink" class="btn" href="/login.html">Войти</a>
+        </div>
+      </div>
+    </header>
+    <main id="mainContent" class="container">
+      <section class="hero">
+        <span class="badge">404</span>
+        <h1>Страница не найдена</h1>
+        <p>Вернитесь в музей и продолжите исследование.</p>
+        <a class="btn primary" href="/index.html">На главную</a>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="/index.html">QAZAQ HISTORY</a>
+        <p>
+          Виртуальный музей истории Казахстана.<br />Исследуйте прошлое,
+          обращаясь к источникам.<br />
+          Учебный проект. Автор: Садвакасов Ермек.
+        </p>
+        <a href="/profile.html">Мой музей →</a>
+      </div>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/theme.js"></script>
+    <script type="module" src="/js/search.js"></script>
+    <script type="module" src="/js/navigation.js"></script>
+  </body>
+</html>

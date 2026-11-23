@@ -1,0 +1,17 @@
+@media (max-width: 520px) {
+  .container {
+    width: min(100% - 22px, var(--max));
+  }
+  .nav-actions .btn:nth-child(1) {
+    display: none;
+  }
+  .stats {
+    grid-template-columns: 1fr;
+  }
+  .hero h1 {
+    font-size: 42px;
+  }
+  .card img {
+    height: 165px;
+  }
+}

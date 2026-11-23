@@ -1,0 +1,905 @@
+{
+  "yasawi": {
+    "query": "Mausoleum Khoja Ahmed Yasawi",
+    "folder": "locations",
+    "caption": "Мавзолей Ходжи Ахмеда Яссауи в Туркестане",
+    "note": "",
+    "file": "File:Mausoleum of Khoja Ahmed Yasavi in Turkestan, Kazakhstan.jpg"
+  },
+  "yasawi-detail": {
+    "query": "Mausoleum Khoja Ahmed Yasawi",
+    "folder": "eras",
+    "caption": "Мавзолей Яссауи: архитектурное наследие средневекового Туркестана",
+    "note": "",
+    "file": "File:Mausoleum of Khoja Ahmed Yasawi in Turkistan 8.jpg"
+  },
+  "yasawi-dome": {
+    "query": "Mausoleum Khoja Ahmed Yasawi",
+    "folder": "khans",
+    "caption": "Мавзолей Яссауи в Туркестане — город, связанный с историей казахских ханов",
+    "note": "",
+    "file": "File:Mausoleum of Khoja Ahmed Yasawi in Turkistan 9.jpg"
+  },
+  "yasawi-facade": {
+    "query": "Mausoleum Khoja Ahmed Yasawi",
+    "folder": "khans",
+    "caption": "Архитектура мавзолея Яссауи в Туркестане",
+    "note": "",
+    "file": "File:Mausoleum of Khoja Ahmed Yasawi in Turkistan 10.jpg"
+  },
+  "yasawi-panorama": {
+    "query": "Mausoleum Khoja Ahmed Yasawi",
+    "folder": "routes",
+    "caption": "Мавзолей Яссауи на историческом маршруте через Туркестан",
+    "note": "",
+    "file": "File:Mausoleum of Khoja Ahmed Yasawi in Hazrat-e Turkestan, Kazakhstan.jpg"
+  },
+  "tamgaly": {
+    "query": "Tamgaly petroglyphs",
+    "folder": "locations",
+    "caption": "Наскальные изображения Танбалы",
+    "note": "",
+    "file": "File:Tamgaly main petroglyph.jpg"
+  },
+  "tamgaly-bull": {
+    "query": "Tamgaly petroglyphs",
+    "folder": "exhibits",
+    "caption": "Петроглиф с изображением быка в Танбалы",
+    "note": "",
+    "file": "File:Tamgaly Petroglyphs Bull.jpg"
+  },
+  "tamgaly-horses": {
+    "query": "Tamgaly petroglyphs",
+    "folder": "eras",
+    "caption": "Изображения лошадей и людей на скалах Танбалы",
+    "note": "",
+    "file": "File:Tamgaly Petroglyphs Horses and humans.jpg"
+  },
+  "tamgaly-dance": {
+    "query": "Tamgaly petroglyphs",
+    "folder": "eras",
+    "caption": "Фигуры людей на петроглифах Танбалы",
+    "note": "",
+    "file": "File:Tamgaly Petroglyphs Dancing People.jpg"
+  },
+  "golden-man": {
+    "query": "Golden man Issyk museum",
+    "folder": "exhibits",
+    "caption": "«Золотой человек» в Центральном государственном музее Казахстана",
+    "note": "Музейная реконструкция костюма по находкам из Иссыкского кургана.",
+    "file": "File:Golden Man, Almaty Central State Museum of Kazakhstan.jpg"
+  },
+  "golden-ibex": {
+    "query": "Golden man Issyk museum",
+    "folder": "exhibits",
+    "caption": "Золотые крылатые козлы — элементы головного убора из Иссыкского кургана",
+    "note": "",
+    "file": "File:Homme dor Issyk - bouquetins ailes.jpg"
+  },
+  "taksai-gold": {
+    "query": "Golden man Issyk museum",
+    "folder": "exhibits",
+    "caption": "Золотые украшения из кургана Таксай I",
+    "note": "Тематический материал сакской культуры; не находка из Иссыкского или Шиликтинского кургана.",
+    "file": "File:Gold jewelry (Taksai I kurgan).jpg"
+  },
+  "berel-standard": {
+    "query": "Berel museum",
+    "folder": "exhibits",
+    "caption": "Байрак из Берельского могильника, IV–III века до н. э.",
+    "note": "",
+    "file": "File:Байрақ. Ж.с.д. IV-III ғғ. (1).jpg"
+  },
+  "berel-pendants": {
+    "query": "Berel museum",
+    "folder": "exhibits",
+    "caption": "Подвески в форме голов архара из Береля, IV–III века до н. э.",
+    "note": "",
+    "file": "File:Арқардың басы бейнеленген ілдіргілер.jpg"
+  },
+  "berel-headdress": {
+    "query": "Berel museum",
+    "folder": "exhibits",
+    "caption": "Войлочный головной убор из Берельского могильника",
+    "note": "",
+    "file": "File:Бас киімі. Киіз. Ж.с.д IV-III ғғ.jpg"
+  },
+  "berel-reconstruction": {
+    "query": "Berel museum",
+    "folder": "eras",
+    "caption": "Антропологическая реконструкция женщины из Береля в Музее археологии и этнографии Уфы",
+    "note": "Реконструкция по черепу; не прижизненный портрет.",
+    "file": "File:Female reconstruction - Pazyryk culture - Museum of Archeology and Ethnography, Ufa.jpg"
+  },
+  "botai": {
+    "query": "Botai settlement",
+    "folder": "locations",
+    "caption": "Историческое поселение Ботай",
+    "note": "",
+    "file": "File:Историческое поселение Ботай.jpg"
+  },
+  "otrar": {
+    "query": "Otrar",
+    "folder": "locations",
+    "caption": "Городище Отрар: вид с воздуха",
+    "note": "",
+    "file": "File:Otrar aerial view-Aug-2018.jpg"
+  },
+  "otrar-city": {
+    "query": "Otrar",
+    "folder": "events",
+    "caption": "Археологическое городище Отрар: аэрофотосъёмка",
+    "note": "",
+    "file": "File:Otrar aerial view from May 2016.jpg"
+  },
+  "otrar-coin": {
+    "query": "Otrar",
+    "folder": "exhibits",
+    "caption": "Медный дирхем, чеканенный в Отраре в 1258–1259 годах",
+    "note": "",
+    "file": "File:Mongol Empire, copper dirham, Otrar, 1258–1259.jpg"
+  },
+  "taraz": {
+    "query": "Taraz mausoleum",
+    "folder": "locations",
+    "caption": "Панорама исторических памятников Тараза",
+    "note": "",
+    "file": "File:Banner Taraz WV.jpg"
+  },
+  "talgar": {
+    "query": "Talgar settlement",
+    "folder": "locations",
+    "caption": "Руины средневекового Талгара",
+    "note": "",
+    "file": "File:Talgar Ancient City.JPG"
+  },
+  "alasha": {
+    "query": "Ulytau mausoleum",
+    "folder": "locations",
+    "caption": "Мавзолей Алаша-хана в Улытау",
+    "note": "",
+    "file": "File:Alasha-Khan Mausoleum-1.jpg"
+  },
+  "jochi-mausoleum": {
+    "query": "Ulytau mausoleum",
+    "folder": "locations",
+    "caption": "Мавзолей Джучи в Улытау",
+    "note": "",
+    "file": "File:Жошы хан кесенесі.jpg"
+  },
+  "independence-monument": {
+    "query": "Almaty independence monument",
+    "folder": "events",
+    "caption": "Монумент Независимости на площади Республики в Алматы",
+    "note": "",
+    "file": "File:Independence Monument in Almaty (AP4M2204 1PS) (20569120951).jpg"
+  },
+  "republic-square": {
+    "query": "Almaty independence monument",
+    "folder": "locations",
+    "caption": "Монумент Независимости на площади Республики",
+    "note": "",
+    "file": "File:Independence Monument Repubic Square Almaty.jpg"
+  },
+  "republic-relief": {
+    "query": "Almaty independence monument",
+    "folder": "events",
+    "caption": "Скульптурные композиции Монумента Независимости в Алматы",
+    "note": "",
+    "file": "File:Republic Square - sculptures at the Independence Monument Almaty.jpg"
+  },
+  "republic-horse": {
+    "query": "Almaty independence monument",
+    "folder": "eras",
+    "caption": "Конная скульптура у Монумента Независимости в Алматы",
+    "note": "",
+    "file": "File:Republic Square - equestrian sculpture at the Independence Monument Almaty.jpg"
+  },
+  "abai": {
+    "query": "encyclopedia-0",
+    "file": "File:Abai Kunanbaev.jpg",
+    "folder": "persons",
+    "caption": "Абай Кунанбайулы: историческая фотография",
+    "note": ""
+  },
+  "shokan": {
+    "query": "encyclopedia-0",
+    "file": "File:Chokan Valikhanov portrait.jpg",
+    "folder": "persons",
+    "caption": "Шокан Уалиханов: исторический портрет",
+    "note": ""
+  },
+  "altynsarin": {
+    "query": "encyclopedia-0",
+    "file": "File:Altynsarin.jpg",
+    "folder": "persons",
+    "caption": "Ыбырай Алтынсарин: историческая фотография",
+    "note": ""
+  },
+  "genghis": {
+    "query": "encyclopedia-0",
+    "file": "File:YuanEmperorAlbumGenghisPortrait.jpg",
+    "folder": "persons",
+    "caption": "Чингисхан: портрет из альбома императоров династии Юань",
+    "note": "Посмертный исторический портрет; не прижизненная фотография."
+  },
+  "batu": {
+    "query": "encyclopedia-0",
+    "file": "File:Batu Khan on the Throne by Rashid al-Din (cropped).jpg",
+    "folder": "persons",
+    "caption": "Бату на троне: средневековая миниатюра",
+    "note": "Условный образ в исторической миниатюре, а не достоверный портрет."
+  },
+  "bilge": {
+    "query": "encyclopedia-0",
+    "file": "File:Turkic 8th Century Marble Statue of Bilge Khan (35580731981).jpg",
+    "folder": "persons",
+    "caption": "Мраморная статуя Бильге-кагана в Национальном музее Монголии",
+    "note": ""
+  },
+  "kul-tegin": {
+    "query": "encyclopedia-0",
+    "file": "File:Turkic Head of Koltegin Statue (35324303410).jpg",
+    "folder": "persons",
+    "caption": "Голова статуи Кюль-тегина из экспозиции Национального музея Монголии",
+    "note": ""
+  },
+  "farabi": {
+    "query": "encyclopedia-0",
+    "file": "File:Alpharabius in Liber Chronicarum 1493 AD.png",
+    "folder": "persons",
+    "caption": "Аль-Фараби в «Нюрнбергской хронике», 1493 год",
+    "note": "Условное изображение мыслителя в европейской хронике; не достоверный прижизненный портрет."
+  },
+  "kashgari-mausoleum": {
+    "query": "encyclopedia-0",
+    "file": "File:2015-09-11-080312 - Upal, Mausoleum des Uigurischen Philologen Muhamad Al Kashgari.JPG",
+    "folder": "persons",
+    "caption": "Мавзолей Махмуда аль-Кашгари в Упале",
+    "note": ""
+  },
+  "makhambet": {
+    "query": "encyclopedia-0",
+    "file": "File:Stamp of Kazakhstan 399.jpg",
+    "folder": "persons",
+    "caption": "Махамбет Утемисулы на почтовой марке Казахстана",
+    "note": "Официальная памятная иллюстрация; не прижизненный портрет."
+  },
+  "shokai": {
+    "query": "encyclopedia-0",
+    "file": "File:Mustafa Shokay in youth (cropped).jpg",
+    "folder": "persons",
+    "caption": "Мустафа Шокай в студенческие годы",
+    "note": ""
+  },
+  "dulatov": {
+    "query": "encyclopedia-0",
+    "file": "File:Dulatov Mirjakip.jpg",
+    "folder": "persons",
+    "caption": "Миржакып Дулатов: историческая фотография",
+    "note": ""
+  },
+  "manshuk": {
+    "query": "encyclopedia-0",
+    "file": "File:M. Mametova, Komsomolskaya Pravda image.jpg",
+    "folder": "persons",
+    "caption": "Маншук Маметова: фотография из газеты «Комсомольская правда»",
+    "note": ""
+  },
+  "aliya": {
+    "query": "encyclopedia-0",
+    "file": "File:Sniper Aliya Nurmuhametqyzy Moldagulova.jpg",
+    "folder": "persons",
+    "caption": "Алия Молдагулова: историческая фотография",
+    "note": ""
+  },
+  "saken": {
+    "query": "encyclopedia-0",
+    "file": "File:Saken Seifullin.jpg",
+    "folder": "persons",
+    "caption": "Сакен Сейфуллин, 1922 год",
+    "note": ""
+  },
+  "zhambyl": {
+    "query": "encyclopedia-0",
+    "file": "File:The Soviet Union 1971 CPA 4065 stamp (Jambyl Jabayev (after Anatoly Yar-Kravchenko)).jpg",
+    "folder": "persons",
+    "caption": "Жамбыл Жабаев на почтовой марке СССР 1971 года",
+    "note": "Памятная марка по художественному портрету."
+  },
+  "satpayev": {
+    "query": "encyclopedia-0",
+    "file": "File:Qanyş Sätpaev 2024 stamp (1444).jpg",
+    "folder": "persons",
+    "caption": "Каныш Сатпаев на почтовой марке Казахстана 2024 года",
+    "note": "Официальная памятная иллюстрация."
+  },
+  "baitursynov": {
+    "query": "encyclopedia-0",
+    "file": "File:Ахмет Байтұрсынұлы (1913-02-02).jpg",
+    "folder": "persons",
+    "caption": "Ахмет Байтурсынулы: фотография февраля 1913 года",
+    "note": ""
+  },
+  "kunaev": {
+    "query": "encyclopedia-0",
+    "file": "File:Kunayev (cropped)(2).jpg",
+    "folder": "persons",
+    "caption": "Динмухамед Кунаев в период работы в Академии наук Казахской ССР",
+    "note": ""
+  },
+  "raiymbek": {
+    "query": "encyclopedia-0",
+    "file": "File:RaimbekALA.JPG",
+    "folder": "persons",
+    "caption": "Мавзолей Райымбек-батыра в Алматы",
+    "note": ""
+  },
+  "shilikty": {
+    "query": "encyclopedia-0",
+    "file": "File:26. Flying deer Chilikti (VII. - VI. B. C.) Kazakhstan.JPG",
+    "folder": "exhibits",
+    "caption": "Золотой олень из Шиликтинского кургана, VII–VI века до н. э.",
+    "note": ""
+  },
+  "berel-harness": {
+    "query": "encyclopedia-0",
+    "file": "File:28. Griffins burial mound Berel (V.-III. B.C.) Kazakhstan.JPG",
+    "folder": "exhibits",
+    "caption": "Декоративные грифоны из Берельского могильника",
+    "note": ""
+  },
+  "sairam": {
+    "query": "encyclopedia-0",
+    "file": "File:SayramSkyline.jpg",
+    "folder": "locations",
+    "caption": "Современный вид центра Сайрама",
+    "note": ""
+  },
+  "aisha-bibi": {
+    "query": "encyclopedia-0",
+    "file": "File:Aisha bibi.png",
+    "folder": "locations",
+    "caption": "Мавзолей Айша-биби близ Тараза",
+    "note": ""
+  },
+  "issyk-site": {
+    "query": "encyclopedia-0",
+    "file": "File:A kurgan at Issyk.JPG",
+    "folder": "locations",
+    "caption": "Раскопанный курган в археологическом комплексе Иссык",
+    "note": ""
+  },
+  "kerei-order": {
+    "query": "specific",
+    "file": "File:Астана, нацмузей, орден Керей хана.jpg",
+    "folder": "khans",
+    "caption": "Памятный орден имени Керей-хана в Национальном музее Казахстана",
+    "note": "Современный мемориальный предмет; не прижизненный портрет хана."
+  },
+  "zhanibek-order": {
+    "query": "specific",
+    "file": "File:Астана, нацмузей, орден Жанибек хана.jpg",
+    "folder": "khans",
+    "caption": "Памятный орден имени Жанибек-хана в Национальном музее Казахстана",
+    "note": "Современный мемориальный предмет; не прижизненный портрет хана."
+  },
+  "tomiris-order": {
+    "query": "specific",
+    "file": "File:Астана, нацмузей, орден царицы Томирис.jpg",
+    "folder": "persons",
+    "caption": "Памятный орден имени Томирис в Национальном музее Казахстана",
+    "note": "Современный мемориальный предмет с условным изображением."
+  },
+  "abulkhair-portrait": {
+    "query": "specific",
+    "file": "File:Abulkhair Khan.jpg",
+    "folder": "khans",
+    "caption": "Историческое изображение Абулхаир-хана, атрибутируемое Джону Кэстлю",
+    "note": "Исторический рисунок; точность портретного сходства не установлена."
+  },
+  "kenesary-monument": {
+    "query": "specific",
+    "file": "File:Kenesary monument, Astana.jpg",
+    "folder": "khans",
+    "caption": "Конный памятник Кенесары-хану в Астане",
+    "note": "Современный памятник; не прижизненный портрет."
+  },
+  "kenesary-letter": {
+    "query": "specific",
+    "file": "File:Letter of Kenesary-sultan.png",
+    "folder": "events",
+    "caption": "Письмо Кенесары Оренбургскому военному губернатору от 22 февраля 1841 года",
+    "note": ""
+  },
+  "khanate-map": {
+    "query": "specific",
+    "file": "File:Казахское ханство.png",
+    "folder": "khans",
+    "caption": "Карта Казахского ханства при Касым-хане",
+    "note": "Современная историческая карта. Границы показаны схематично; не портрет хана."
+  },
+  "khanate-coin": {
+    "query": "specific",
+    "file": "File:KZ-2015-500tenge-Khanate-b.png",
+    "folder": "khans",
+    "caption": "Памятная монета Казахстана «550 лет Казахскому ханству», 2015 год",
+    "note": "Современная памятная монета с условными образами ханов."
+  },
+  "bokeikhan": {
+    "query": "specific",
+    "file": "File:Alikhan Bukeikhanov in 1918.jpg",
+    "folder": "persons",
+    "caption": "Алихан Букейханов, 1918 год",
+    "note": ""
+  },
+  "alash-group": {
+    "query": "specific",
+    "file": "File:Alash intelligentsia, Semipalatinsk, 1918.jpg",
+    "folder": "events",
+    "caption": "Представители движения «Алаш» в Семипалатинске, 1918 год",
+    "note": ""
+  },
+  "alash-document": {
+    "query": "specific",
+    "file": "File:Alash Orda document 1918.jpg",
+    "folder": "exhibits",
+    "caption": "Письмо Алихана Букейханова начальнику земской управы Семипалатинского уезда, июнь 1918 года",
+    "note": ""
+  },
+  "abylai-shapan": {
+    "query": "specific",
+    "file": "File:Абылай ханның шапаны. XVIII ғ. Орталық Қазақстан.jpg",
+    "folder": "khans",
+    "caption": "Шапан Абылай-хана, XVIII век: музейный экспонат",
+    "note": ""
+  },
+  "kazybek-shapan": {
+    "query": "specific",
+    "file": "File:Қазыбек бидің шапаны XVIII ғ. Орталық Қазақстан.jpg",
+    "folder": "persons",
+    "caption": "Шапан Казыбек-би, XVIII век: музейный экспонат",
+    "note": ""
+  },
+  "abylai-stamp": {
+    "query": "encyclopedia-0",
+    "file": "File:2000 Stamp of Kazakhstan - Abylai Khan (cropped).jpg",
+    "folder": "khans",
+    "caption": "Абылай-хан на почтовой марке Казахстана 2000 года",
+    "note": "Официальная памятная иллюстрация с условным портретом."
+  },
+  "national-museum": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:National Museum of the Republic of Kazakhstan 01.jpg",
+    "folder": "locations",
+    "caption": "Национальный музей Республики Казахстан в Астане",
+    "note": ""
+  },
+  "orhon": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Астана, нацмузей, стела.jpg",
+    "folder": "exhibits",
+    "caption": "Текст на музейной копии стелы Кюль-тегина",
+    "note": "Музейная копия орхонского памятника."
+  },
+  "tonyukuk": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Stella of Ton'ukok.jpg",
+    "folder": "persons",
+    "caption": "Стела Тоньюкука в экспозиции Национального музея Казахстана",
+    "note": "Музейная экспозиция памятника древнетюркской письменности."
+  },
+  "balbal": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Stone statue, National museum of the Republic of Kazakhstan 02.jpg",
+    "folder": "exhibits",
+    "caption": "Каменное изваяние в Национальном музее Казахстана",
+    "note": ""
+  },
+  "balbal-west": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Stone statue, National museum of the Republic of Kazakhstan 03.jpg",
+    "folder": "eras",
+    "caption": "Каменное изваяние из музейной коллекции Казахстана",
+    "note": ""
+  },
+  "balbal-kimak": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Stone statue, National museum of the Republic of Kazakhstan 05.jpg",
+    "folder": "eras",
+    "caption": "Каменная скульптура из экспозиции Национального музея Казахстана",
+    "note": ""
+  },
+  "balbal-kipchak": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Stone statue, National museum of the Republic of Kazakhstan 07.jpg",
+    "folder": "eras",
+    "caption": "Каменное изваяние: материальное наследие степи",
+    "note": ""
+  },
+  "saka-weapon": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Қалқан. Ағаш. Ж.с.д IV-III ғғ. Берел қорымы, Шығыс Қазақстан.jpg",
+    "folder": "exhibits",
+    "caption": "Деревянный щит из Берельского могильника, IV–III века до н. э.",
+    "note": ""
+  },
+  "saka-armour": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Reconstruction of Saka king's clothing.jpg",
+    "folder": "exhibits",
+    "caption": "Музейная реконструкция одежды сакского правителя",
+    "note": "Современная музейная реконструкция по археологическим материалам."
+  },
+  "clothing": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Бас киімі. Киіз. Ж.с.д IV-III ғғ. (1).jpg",
+    "folder": "exhibits",
+    "caption": "Войлочный головной убор из Береля, IV–III века до н. э.",
+    "note": "Археологический образец одежды; не современный казахский национальный костюм."
+  },
+  "attila": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Астана, нацмузей, орден Аттилы.jpg",
+    "folder": "persons",
+    "caption": "Памятный орден имени Аттилы в Национальном музее Казахстана",
+    "note": "Современный мемориальный предмет с условным образом; не достоверный портрет."
+  },
+  "kabanbai": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Астана, нацмузей, орден Кабанбай батыра.jpg",
+    "folder": "persons",
+    "caption": "Памятный орден имени Кабанбай-батыра в Национальном музее Казахстана",
+    "note": "Мемориальный предмет с условным образом."
+  },
+  "bogenbai": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Астана, нацмузей, орден Богенбай батыра.jpg",
+    "folder": "persons",
+    "caption": "Памятный орден имени Богенбай-батыра в Национальном музее Казахстана",
+    "note": "Мемориальный предмет с условным образом."
+  },
+  "tole": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Астана, нацмузей, орден Толе би.jpg",
+    "folder": "persons",
+    "caption": "Памятный орден имени Толе-би в Национальном музее Казахстана",
+    "note": "Мемориальный предмет с условным образом."
+  },
+  "famine-museum": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Аштық кезіндегі ұлттық мұражай экспонаты.jpg",
+    "folder": "events",
+    "caption": "Экспонат музейного раздела о голоде в Казахстане",
+    "note": ""
+  },
+  "soviet-museum": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:РКФСР-де шығарылған кеңестік рубльдер мен червонецтер. 1919-1923 жж.jpg",
+    "folder": "eras",
+    "caption": "Советские рубли и червонцы 1919–1923 годов в музейной экспозиции",
+    "note": ""
+  },
+  "virgin-museum": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:О. Әубәкірованың \"Еңбекте үздік шыққаны үшін\" медалі.jpg",
+    "folder": "events",
+    "caption": "Медаль «За трудовое отличие» целинницы О. Аубакировой в музейной экспозиции",
+    "note": ""
+  },
+  "alzhir": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Л. Френкелдің сөмкесі.jpg",
+    "folder": "events",
+    "caption": "Сумка Л. Френкель, заключённой лагеря АЛЖИР",
+    "note": "Музейный предмет памяти о репрессиях."
+  },
+  "war-memorial": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:1940 жылғы үлгідегі каска.jpg",
+    "folder": "events",
+    "caption": "Каска образца 1940 года в Национальном музее Казахстана",
+    "note": "Музейный предмет времён Второй мировой войны."
+  },
+  "kyzylorda": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Қызылорда қаласы.jpg",
+    "folder": "events",
+    "caption": "Исторические виды Кызылорды в музейной экспозиции",
+    "note": ""
+  },
+  "kazakh-yurt": {
+    "query": "category:Abulkhair Khan",
+    "file": "File:Reception of a foreign traveler in the yurt of Abulkhair Khan. Engraved lithograph after a drawing by John Castle, 1736.png",
+    "folder": "eras",
+    "caption": "Приём путешественника в юрте Абулхаир-хана: гравюра по рисунку Джона Кэстля, 1736 год",
+    "note": "Историческая гравюра, а не фотография."
+  },
+  "constitution": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Constitution of Kazakhstan (14944227840).jpg",
+    "folder": "events",
+    "caption": "Конституция Казахстана в музейной экспозиции",
+    "note": ""
+  },
+  "sauran": {
+    "query": "category:Sauran",
+    "file": "File:Sauran 1.jpg",
+    "folder": "locations",
+    "caption": "Руины средневекового города Сауран",
+    "note": ""
+  },
+  "almaty-old": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Жазу машинасы. ХХ ғ. басы.jpg",
+    "folder": "eras",
+    "caption": "Пишущая машинка начала XX века в музейной экспозиции",
+    "note": "Тематический предмет эпохи; не фотография Алматы."
+  },
+  "berel-griffin": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Стильдендірілген және бүркіт басы грифоны бейнеленген салпыншық.jpg",
+    "folder": "exhibits",
+    "caption": "Подвески в виде грифонов из Берельского могильника, IV–III века до н. э.",
+    "note": ""
+  },
+  "imperial-coins": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Патшалы Ресейдің шақалары.jpg",
+    "folder": "eras",
+    "caption": "Монеты Российской империи в музейной экспозиции",
+    "note": ""
+  },
+  "tribal-stone": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Таңбалы тас. Ұлытау облысы. XVI-XIX ғғ.jpg",
+    "folder": "khans",
+    "caption": "Камень с родовыми знаками из Улытау, XVI–XIX века",
+    "note": ""
+  },
+  "khanate-cauldron": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Үш тағанды шойын қазан. XV-XVIII ғғ. Төлеби ауданы. Тұран ойпаты.jpg",
+    "folder": "khans",
+    "caption": "Чугунный казан на трёх ножках, XV–XVIII века, Туранская низменность",
+    "note": ""
+  },
+  "momyshuly": {
+    "query": "people-a",
+    "file": "File:Egemen Archive Momyshuly Margulan (Bauyrjan cropped).jpg",
+    "folder": "persons",
+    "caption": "Бауыржан Момышулы: фотография из архива Egemen",
+    "note": "На Wikimedia Commons подтверждено разрешение правообладателя архива."
+  },
+  "khiuaz": {
+    "query": "people-a",
+    "file": "File:Khiuaz Dospanova.jpg",
+    "folder": "persons",
+    "caption": "Хиуаз Доспанова: историческая фотография в военной форме",
+    "note": ""
+  },
+  "amangeldy": {
+    "query": "people-a",
+    "file": "File:Amangeldy Imanov 2023 stamp of Kazakhstan.jpg",
+    "folder": "persons",
+    "caption": "Амангельды Иманов на памятной марке Казахстана 2023 года",
+    "note": "Официальная иллюстрация с условным образом; не прижизненный портрет."
+  },
+  "kurmangazy": {
+    "query": "people-b",
+    "file": "File:Equestrian monument to Kurmangazy Sagyrbayuly in Aktau, Kazakhstan.jpg",
+    "folder": "persons",
+    "caption": "Конный памятник Курмангазы Сагырбайулы в Актау",
+    "note": "Современный памятник."
+  },
+  "saraychik": {
+    "query": "places-a",
+    "file": "File:Сарайчик раскопки.jpg",
+    "folder": "locations",
+    "caption": "Археологические раскопки городища Сарайчик",
+    "note": ""
+  },
+  "zhankent": {
+    "query": "places-a",
+    "file": "File:Dzhankent citadel & tower 2013.JPG",
+    "folder": "locations",
+    "caption": "Цитадель Жанкента и угловая башня, раскопки 2013 года",
+    "note": ""
+  },
+  "zhankent-pottery": {
+    "query": "places-a",
+    "file": "File:Dzhankent pottery types.jpg",
+    "folder": "exhibits",
+    "caption": "Типы керамики из слоёв Жанкента IX–X веков",
+    "note": "Археологическая иллюстрация из материалов экспедиции."
+  },
+  "sygnak": {
+    "query": "places-a",
+    "file": "File:Sighnaq.jpg",
+    "folder": "locations",
+    "caption": "Изображение городища Сыгнак на почтовом блоке Казахстана",
+    "note": "Официальная памятная иллюстрация; не современная отдельная фотография городища."
+  },
+  "babadzha": {
+    "query": "places-b",
+    "file": "File:Babazhi Khatun Mausoleum.JPG",
+    "folder": "locations",
+    "caption": "Мавзолей Бабаджа-хатун близ Тараза",
+    "note": ""
+  },
+  "akyrtas": {
+    "query": "places-b",
+    "file": "File:Akyrtas 05-2020.jpg",
+    "folder": "locations",
+    "caption": "Каменные стены археологического комплекса Акыртас",
+    "note": ""
+  },
+  "besshatyr": {
+    "query": "places-b",
+    "file": "File:Besshatyr.jpg",
+    "folder": "locations",
+    "caption": "Археологический комплекс Бесшатыр",
+    "note": ""
+  },
+  "begazy": {
+    "query": "places-b",
+    "file": "File:Begazy 2026-1.jpg",
+    "folder": "locations",
+    "caption": "Могильник Бегазы",
+    "note": ""
+  },
+  "begazy-masonry": {
+    "query": "places-b",
+    "file": "File:Begazy 2026-2.jpg",
+    "folder": "exhibits",
+    "caption": "Каменные сооружения могильника Бегазы",
+    "note": ""
+  },
+  "kostobe": {
+    "query": "places-c",
+    "file": "File:Kostobe-2.jpg",
+    "folder": "locations",
+    "caption": "Археологическое городище Костобе",
+    "note": ""
+  },
+  "kulan-context": {
+    "query": "places-c",
+    "file": "File:Welcome to Kulan.jpg",
+    "folder": "locations",
+    "caption": "Въезд в современный Кулан",
+    "note": "Современный населённый пункт рядом с историческим городищем; не фотография средневековых руин."
+  },
+  "polygon": {
+    "query": "modern-events",
+    "file": "File:Semipalatinsk crater and lake.jpg",
+    "folder": "events",
+    "caption": "Кратеры и озеро на территории бывшего Семипалатинского полигона",
+    "note": ""
+  },
+  "alzhir-memorial": {
+    "query": "modern-events",
+    "file": "File:Gulag ALZHIR in Astana, Kazakhstan, Monument to the victims 02.jpg",
+    "folder": "eras",
+    "caption": "Мемориал жертвам лагеря АЛЖИР",
+    "note": ""
+  },
+  "horde-coin": {
+    "query": "coins",
+    "file": "File:Dirhems of the Golden Horde, 1251-1259. Bulgar.jpg",
+    "folder": "khans",
+    "caption": "Дирхемы Золотой Орды, чеканенные в Булгаре в 1251–1259 годах",
+    "note": "Нумизматический материал эпохи Джучидов; не портрет казахского хана."
+  },
+  "issyk-bowl": {
+    "query": "material",
+    "file": "File:Issyk kurgan bowl with inscription.jpg",
+    "folder": "exhibits",
+    "caption": "Серебряная чаша с надписью из Иссыкского кургана",
+    "note": ""
+  },
+  "qazaq-newspaper": {
+    "query": "material",
+    "file": "File:7-й номер газеты «Казах» от 22 марта 1913 года.jpg",
+    "folder": "exhibits",
+    "caption": "Газета «Қазақ»: № 7 от 22 марта 1913 года",
+    "note": ""
+  },
+  "karakhanid-coin": {
+    "query": "karakhanid",
+    "file": "File:Ali-Tegin.jpg",
+    "folder": "exhibits",
+    "caption": "Монета караханидского правителя Али-тегина",
+    "note": ""
+  },
+  "kashgari-map": {
+    "query": "kashgari-map",
+    "file": "File:Kashgari map.jpg",
+    "folder": "exhibits",
+    "caption": "Карта мира Махмуда аль-Кашгари из «Диван лугат ат-тюрк»",
+    "note": "Воспроизведение исторической карты из рукописного источника."
+  },
+  "zheltoksan": {
+    "query": "zheltoksan",
+    "file": "File:Dawn of Liberty (AP4M2178 1PS) (29725981895).jpg",
+    "folder": "events",
+    "caption": "Монумент «Рассвет свободы» в Алматы, посвящённый событиям декабря 1986 года",
+    "note": ""
+  },
+  "astana": {
+    "query": "astana",
+    "file": "File:Baiterek.jpg",
+    "folder": "eras",
+    "caption": "Монумент Байтерек в Астане",
+    "note": ""
+  },
+  "flag": {
+    "query": "flag",
+    "file": "File:Astana Day, celebration.jpg",
+    "folder": "events",
+    "caption": "Государственные флаги Казахстана на праздновании Дня Астаны",
+    "note": "Фотография современного празднования; не церемония принятия символов в 1992 году."
+  },
+  "tenge": {
+    "query": "tenge",
+    "file": "File:Kazakhstan-1993-Bill-100-Obverse.jpg",
+    "folder": "events",
+    "caption": "Банкнота 100 тенге первого выпуска, 1993 год",
+    "note": ""
+  },
+  "bukey": {
+    "query": "bukey",
+    "file": "File:Khan Ordasy Mosque.jpg",
+    "folder": "locations",
+    "caption": "Мечеть исторического комплекса Хан Ордасы",
+    "note": ""
+  },
+  "makhambet-mausoleum": {
+    "query": "category:Mausoleums in Kazakhstan",
+    "file": "File:Makhambet Otemisuly Mausoleum.jpg",
+    "folder": "persons",
+    "caption": "Мавзолей Махамбета Утемисулы",
+    "note": "Мемориальный памятник соратнику Исатая Тайманулы; не изображение Исатая."
+  },
+  "chainmail": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Бек сауыт. XVII ғ.jpg",
+    "folder": "khans",
+    "caption": "Кольчуга XVII века из Южного Казахстана в Национальном музее",
+    "note": "Материальный образец эпохи; принадлежность конкретному хану не утверждается."
+  },
+  "khanate-helmet": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Дуылға XVIII ғ.jpg",
+    "folder": "khans",
+    "caption": "Шлем XVIII века в Национальном музее Казахстана",
+    "note": "Материальный образец эпохи; принадлежность конкретному хану не утверждается."
+  },
+  "saka-incense": {
+    "query": "category:National Museum of the Republic of Kazakhstan",
+    "file": "File:Saka incense burner, Almaty, 2nd-1st century BCE.jpg",
+    "folder": "exhibits",
+    "caption": "Сакская курильница из Алматы, II–I века до н. э.",
+    "note": "Тематический аналог из другого места находки; не берельская курильница."
+  },
+  "golden-man-display": {
+    "query": "Golden man Issyk museum",
+    "file": "File:Golden Man in Central State Museum of the Republic of Kazakhstan.jpg",
+    "folder": "hero",
+    "caption": "Музейная реконструкция «Золотого человека» в Центральном государственном музее Казахстана",
+    "note": "Реконструкция костюма по находкам из Иссыкского кургана."
+  },
+  "turkic-belt": {
+    "query": "people-c",
+    "file": "File:Turkic Gold Belt Decorations (34869950194).jpg",
+    "folder": "eras",
+    "caption": "Золотые поясные украшения тюркской эпохи в Национальном музее Монголии",
+    "note": ""
+  },
+  "turkic-belt-ornaments": {
+    "query": "people-c",
+    "file": "File:Turkic Gold Belt Ornaments (35671983336).jpg",
+    "folder": "eras",
+    "caption": "Детали золотого пояса тюркской эпохи в Национальном музее Монголии",
+    "note": ""
+  }
+}

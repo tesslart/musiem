@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Вход — Qazaq History</title>
+    <link rel="stylesheet" href="/css/variables.css" />
+    <link rel="stylesheet" href="/css/reset.css" />
+    <link rel="stylesheet" href="/css/layout.css" />
+    <link rel="stylesheet" href="/css/components.css" />
+    <link rel="stylesheet" href="/css/pages.css" />
+    <link rel="stylesheet" href="/css/responsive.css" />
+    <link rel="stylesheet" href="/css/museum.css" />
+    <link rel="stylesheet" href="/css/premium.css" />
+    <link rel="stylesheet" href="/css/auth.css" />
+  </head>
+  <body>
+    <a href="#mainContent" class="skip-link">Перейти к содержимому</a>
+    <header class="site-header">
+      <div class="container nav">
+        <a class="brand" href="/index.html"
+          ><span class="brand-mark">✦</span
+          ><span>QAZAQ<small>HISTORY MUSEUM</small></span></a
+        ><button
+          id="menuToggle"
+          class="btn menu-toggle"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Открыть меню"
+        >
+          ☰
+        </button>
+        <nav id="mainNav" class="nav-links" aria-label="Основная навигация">
+          <a href="/catalog.html?type=eras">Эпохи</a
+          ><a href="/khans.html">Ханы</a
+          ><a href="/catalog.html?type=persons">Личности</a
+          ><a href="/catalog.html?type=events">События</a
+          ><a href="/catalog.html?type=exhibits">Коллекция</a
+          ><a href="/timeline.html">Хронология</a><a href="/map.html">Карта</a
+          ><a href="/routes.html">Маршруты</a><a href="/quiz.html">Тесты</a>
+        </nav>
+        <div class="nav-actions">
+          <button id="themeToggle" class="btn" aria-label="Переключить тему">
+            ◐</button
+          ><a id="accountLink" class="btn" href="/login.html">Войти</a>
+        </div>
+      </div>
+    </header>
+    <main id="mainContent" class="container auth-page">
+      <section class="panel study-mode" aria-labelledby="studyModeTitle">
+        <div class="study-mode-copy">
+          <span class="badge">Быстрый доступ</span>
+          <h2 id="studyModeTitle">Учебный режим</h2>
+          <p>
+            Профили, избранное, результаты и изменения админки сохраняются
+            только в этом браузере. Это демонстрация, а не защищённая система
+            аккаунтов. Используйте вымышленные данные и отдельный учебный
+            пароль.
+          </p>
+        </div>
+        <div class="study-mode-actions">
+          <button class="btn primary" type="button" data-demo-role="USER">
+            Открыть учебный профиль
+          </button>
+          <button class="btn" type="button" data-demo-role="ADMIN">
+            Открыть учебную админку
+          </button>
+          <button
+            class="btn study-mode-reset"
+            type="button"
+            id="resetSchoolData"
+          >
+            Сбросить учебные данные
+          </button>
+        </div>
+      </section>
+      <section class="two-col auth-forms" aria-label="Вход и регистрация">
+        <form id="loginForm" class="panel form">
+          <h1>Вход</h1>
+          <label
+            >Email<input
+              class="field"
+              type="email"
+              name="email"
+              required /></label
+          ><label
+            >Пароль<input
+              class="field"
+              type="password"
+              name="password"
+              required /></label
+          ><button class="btn primary">Войти</button>
+        </form>
+        <form id="registerForm" class="panel form">
+          <h2>Регистрация</h2>
+          <p class="muted">
+            Нужна только для избранного и сохранения результатов.
+          </p>
+          <label>Имя<input class="field" name="name" required /></label
+          ><label
+            >Email<input
+              class="field"
+              type="email"
+              name="email"
+              required /></label
+          ><label
+            >Пароль<input
+              class="field"
+              type="password"
+              name="password"
+              minlength="8"
+              required /></label
+          ><button class="btn">Создать аккаунт</button>
+        </form>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a class="brand" href="/index.html">QAZAQ HISTORY</a>
+        <p>
+          Виртуальный музей истории Казахстана.<br />Исследуйте прошлое,
+          обращаясь к источникам.<br />
+          Учебный проект. Автор: Садвакасов Ермек.
+        </p>
+        <a href="/profile.html">Мой музей →</a>
+      </div>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script type="module" src="/js/theme.js"></script>
+    <script type="module" src="/js/search.js"></script>
+    <script type="module" src="/js/login.js"></script>
+    <script type="module" src="/js/navigation.js"></script>
+  </body>
+</html>
