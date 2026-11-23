@@ -40,12 +40,22 @@ async function load() {
     if (map && place.latitude !== null && place.longitude !== null) {
       const marker = L.marker(
         [Number(place.latitude), Number(place.longitude)],
-        { alt: place.title },
+        {
+          title: place.title,
+          icon: L.divIcon({
+            className: "museum-marker",
+            html: "<span></span>",
+            iconSize: [26, 30],
+            iconAnchor: [13, 27],
+            popupAnchor: [0, -24],
+          }),
+        },
       )
         .addTo(markers)
         .bindPopup(
           `${image(place, "popup-image")}${imageCredit(place)}<strong>${escapeHtml(place.title)}</strong><p>${escapeHtml(place.summary)}</p><a href="${detailLink("locations", place.slug)}">История и источники →</a>`,
         );
+      marker.getElement()?.setAttribute("aria-label", place.title);
       placeMarkers.set(place.id, marker);
       if (new URLSearchParams(location.search).get("place") === place.slug) {
         map.flyTo(marker.getLatLng(), 10, {

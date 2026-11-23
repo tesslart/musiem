@@ -38,13 +38,19 @@ async function load() {
       .split("\n")
       .map((p) => `<p>${p}</p>`)
       .join("");
+  // Most biographies repeat the summary word for word; show it once.
+  const body = item.description || item.biography;
+  const bodyHtml =
+    String(body ?? "").trim() === String(item.summary ?? "").trim()
+      ? ""
+      : text(body);
   const sections = (item.sections || [])
     .map(
       (section) =>
         `<section><h2>${escapeHtml(section.heading)}</h2>${text(section.body)}</section>`,
     )
     .join("");
-  host.innerHTML = `${reviewComments(item)}<a class="text-link" href="/catalog.html?type=${encodeURIComponent(type)}">← ${typeLabel(type)}: каталог</a><div class="detail-heading"><span class="badge">${typeLabel(type)}</span><h1>${escapeHtml(item.title || item.name)}</h1><p class="muted">${escapeHtml(period(item))}</p></div><div class="two-col"><article><p class="lead">${escapeHtml(item.summary)}</p>${text(item.description || item.biography)}${[
+  host.innerHTML = `${reviewComments(item)}<a class="text-link" href="/catalog.html?type=${encodeURIComponent(type)}">← ${typeLabel(type)}: каталог</a><div class="detail-heading"><span class="badge">${typeLabel(type)}</span><h1>${escapeHtml(item.title || item.name)}</h1><p class="muted">${escapeHtml(period(item))}</p></div><div class="two-col"><article><p class="lead">${escapeHtml(item.summary)}</p>${bodyHtml}${[
     ["internal_policy", "Внутренняя политика"],
     ["foreign_policy", "Внешняя политика"],
     ["territories", "Территории"],

@@ -256,17 +256,19 @@ input[type="radio"] {
   animation: entrance var(--transition-slow) 0.24s both;
 }
 .museum-stats {
-  background: var(--color-paper);
-  color: var(--color-ink);
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-top: 0;
   border-radius: 0 0 var(--radius-lg) var(--radius-lg);
   padding: var(--spacing-lg) var(--spacing-md);
 }
 .museum-stats .stat strong {
-  color: var(--color-paper-accent);
+  color: var(--accent);
   font-variant-numeric: tabular-nums;
 }
 .museum-stats .stat span {
-  color: var(--color-paper-muted);
+  color: var(--muted);
 }
 .card,
 .route-card {
@@ -328,6 +330,11 @@ img[data-museum-image].image-ready {
   opacity: 1;
 }
 :root img.image-contain {
+  background: var(--surface-2);
+}
+/* These two files have transparent areas and need a light backdrop. */
+:root img.image-contain[src*="khanate-map"],
+:root img.image-contain[src*="khanate-coin"] {
   background: var(--color-paper);
 }
 .panel {
@@ -913,6 +920,143 @@ body:has(dialog[open]) {
   dialog {
     padding: 24px;
   }
+}
+/* Compact page tops: results start closer to the first screen. */
+.page-hero {
+  padding: 48px 0 24px;
+}
+.section.catalog-section {
+  padding-top: 8px;
+  padding-bottom: var(--spacing-lg);
+}
+.filters-toggle {
+  display: none;
+}
+@media (max-width: 768px) {
+  .page-hero {
+    padding: 28px 0 8px;
+  }
+  .filters-toggle {
+    display: inline-flex;
+    width: 100%;
+    margin-top: var(--spacing-xs);
+  }
+  .filters:not(.is-open) {
+    display: none;
+  }
+  .filters.is-open {
+    margin-top: var(--spacing-sm);
+  }
+}
+/* Article page */
+.detail-heading {
+  margin: 8px 0 16px;
+  padding: var(--spacing-sm) 0;
+}
+.detail-heading h1 {
+  margin: 10px 0 8px;
+}
+.detail-heading p {
+  margin: 0;
+}
+@media (max-width: 768px) {
+  #detail > .two-col > aside {
+    order: -1;
+  }
+  .detail-cover {
+    height: 320px;
+  }
+}
+/* Quiz page */
+.section.quiz-layout {
+  max-width: none;
+  padding-top: var(--spacing-sm);
+  padding-bottom: var(--spacing-lg);
+  grid-template-columns: minmax(0, 1fr);
+}
+@media (min-width: 1000px) {
+  .section.quiz-layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+#submitQuiz {
+  grid-column: 1 / -1;
+  justify-self: start;
+}
+.quiz-option {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    background var(--transition-fast);
+}
+.quiz-option input {
+  flex: none;
+  margin: 0;
+}
+.quiz-option:hover {
+  border-color: var(--accent);
+}
+.quiz-option:has(input:checked) {
+  border-color: var(--accent);
+  background: var(--surface-2);
+}
+.quiz-progress {
+  position: sticky;
+  top: 96px;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: 10px var(--spacing-sm);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  font-size: 14px;
+}
+.quiz-progress[hidden] {
+  display: none;
+}
+.quiz-progress span {
+  flex: none;
+}
+.quiz-progress progress {
+  flex: 1;
+  min-width: 0;
+  height: 6px;
+  accent-color: var(--accent);
+}
+@media (max-width: 768px) {
+  .quiz-progress {
+    top: 80px;
+  }
+}
+/* Map markers in the site palette */
+.museum-marker {
+  background: none;
+  border: 0;
+}
+.museum-marker span {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  box-sizing: border-box;
+  width: 20px;
+  height: 20px;
+  background: var(--color-primary);
+  border: 2px solid var(--color-ink);
+  border-radius: 50% 50% 50% 0;
+  box-shadow: 0 3px 8px rgb(0 0 0 / 0.4);
+  transform: rotate(-45deg);
+}
+.museum-marker span::after {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  background: var(--color-ink);
 }
 @media (prefers-reduced-motion: reduce) {
   *,

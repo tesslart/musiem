@@ -6,7 +6,16 @@ let questions = [],
   quizId,
   sequence = 0;
 const host = document.querySelector("#quiz"),
-  resultHost = document.querySelector("#quizResult");
+  resultHost = document.querySelector("#quizResult"),
+  progress = document.querySelector("#quizProgress");
+function updateProgress() {
+  const answered = questions.filter((q) =>
+    document.querySelector(`input[name="q${q.id}"]:checked`),
+  ).length;
+  progress.hidden = false;
+  progress.innerHTML = `<span>Отвечено ${answered} из ${questions.length}</span><progress max="${questions.length}" value="${answered}" aria-label="Прогресс теста"></progress>`;
+}
+host.addEventListener("change", updateProgress);
 function shuffled(items) {
   const result = [...items];
   for (let i = result.length - 1; i > 0; i--) {
@@ -32,6 +41,7 @@ async function load() {
       .join("") +
     '<button id="submitQuiz" class="btn primary">Проверить ответы</button>';
   document.querySelector("#submitQuiz").onclick = submit;
+  updateProgress();
 }
 async function submit() {
   const button = document.querySelector("#submitQuiz"),
@@ -52,6 +62,7 @@ async function submit() {
     });
     resultHost.innerHTML = `<div class="panel"><span class="badge">Тест завершён</span><h2>${result.score} из ${result.total} · ${result.percent}%</h2><p>${result.saved ? "Результат сохранён в профиле." : "Войдите перед следующим тестом, чтобы сохранить результат."}</p>${result.review.map((r) => `<article class="review ${r.correct ? "correct" : "incorrect"}"><h3>${r.correct ? "✓" : "×"} ${escapeHtml(r.question)}</h3><p>Ваш ответ: ${escapeHtml(r.selectedAnswer)}<br>Правильный ответ: <strong>${escapeHtml(r.correctAnswer)}</strong></p><p>${escapeHtml(r.explanation)}</p>${r.recommendation ? `<a class="text-link" href="${detailLink(r.recommendation.type, r.recommendation.slug)}">Материал для повторения →</a>` : ""}</article>`).join("")}<button id="retryQuiz" class="btn">Пройти ещё раз</button></div>`;
     host.querySelectorAll("input").forEach((i) => (i.disabled = true));
+    progress.hidden = true;
     document.querySelector("#retryQuiz").onclick = () =>
       load().catch((e) => fail(host, e));
     resultHost.scrollIntoView({ behavior: "smooth" });

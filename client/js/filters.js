@@ -53,6 +53,19 @@ export async function buildFilters(host, type, { khans = false } = {}) {
     '<button type="button" class="btn" data-reset-filters>Сбросить</button><p class="meta" data-filter-hint role="status" style="flex-basis:100%" hidden></p>',
   );
   const hint = host.querySelector("[data-filter-hint]");
+  // On phones the panel is collapsed so results start on the first screen.
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "btn filters-toggle";
+  toggle.setAttribute("aria-controls", host.id);
+  toggle.setAttribute("aria-expanded", "false");
+  toggle.textContent = "Фильтры";
+  const setOpen = (open) => {
+    host.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+  };
+  toggle.onclick = () => setOpen(!host.classList.contains("is-open"));
+  host.before(toggle);
   host.querySelector("[data-reset-filters]").onclick = () => {
     host.reset();
     host.dispatchEvent(new Event("input", { bubbles: true }));
@@ -68,6 +81,9 @@ export async function buildFilters(host, type, { khans = false } = {}) {
     const from = query.get("from"),
       to = query.get("to"),
       swapped = from !== null && to !== null && Number(from) > Number(to);
+    const active = [...query.keys()].length;
+    toggle.textContent = active ? `Фильтры · ${active}` : "Фильтры";
+    if (swapped) setOpen(true);
     hint.hidden = !swapped;
     hint.textContent = swapped
       ? `Начальный год больше конечного, показан период ${to}–${from}.`
