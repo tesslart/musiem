@@ -92,6 +92,51 @@ function text(value) {
     .toLocaleLowerCase("ru")
     .replaceAll("ё", "е");
 }
+function periodStart(row, type) {
+  return type === "persons"
+    ? (row.reign_start ?? row.birth_year ?? row.death_year)
+    : row.start_year;
+}
+function periodEnd(row, type) {
+  if (type === "persons")
+    return row.reign_start != null
+      ? (row.reign_end ?? row.reign_start)
+      : (row.death_year ?? row.birth_year);
+  if (row.start_year == null) return row.start_year;
+  // An era without an end year is still ongoing; an event is a single year.
+  return (
+    row.end_year ??
+    (type === "eras" ? new Date().getFullYear() : row.start_year)
+  );
+}
+function centuryRange(century) {
+  const start = century > 0 ? (century - 1) * 100 + 1 : century * 100;
+  return [start, start + 99];
+}
+function centuryOf(value) {
+  return value > 0 ? Math.ceil(value / 100) : Math.floor(value / 100) || 1;
+}
+function availableCenturies(items, type) {
+  const dated = items.filter((row) => periodStart(row, type) != null);
+  // Deep prehistory would add hundreds of empty-looking centuries to the list.
+  const starts = dated
+    .map((row) => periodStart(row, type))
+    .filter((value) => value >= -10000);
+  if (!starts.length) return [];
+  const result = [];
+  const last = centuryOf(new Date().getFullYear());
+  for (let century = centuryOf(Math.min(...starts)); century <= last; century++) {
+    if (century === 0) continue;
+    const [from, to] = centuryRange(century);
+    if (
+      dated.some(
+        (row) => periodStart(row, type) <= to && periodEnd(row, type) >= from,
+      )
+    )
+      result.push(century);
+  }
+  return result;
+}
 function sections(data, row, type) {
   return (
     row.sections ??
@@ -117,8 +162,8 @@ function matches(data, row, type, query) {
 function list(data, state, type, query, admin = false) {
   if (!Object.hasOwn(data.meta.fields, type)) error("Неизвестный раздел.");
   const khans = data.person_categories.find((c) => c.slug === "khans")?.id;
-  const year = (row) =>
-    type === "persons" ? (row.reign_start ?? row.birth_year) : row.start_year;
+  const year = (row) => periodStart(row, type);
+  const finish = (row) => periodEnd(row, type);
   for (const key of ["from", "to", "century"])
     if (
       query.get(key) &&
@@ -151,7 +196,7 @@ function list(data, state, type, query, admin = false) {
     }
     if (
       query.get("from") &&
-      (year(row) == null || year(row) < Number(query.get("from")))
+      (finish(row) == null || finish(row) < Number(query.get("from")))
     )
       return false;
     if (
@@ -160,9 +205,8 @@ function list(data, state, type, query, admin = false) {
     )
       return false;
     if (query.get("century")) {
-      const century = Number(query.get("century")),
-        start = century > 0 ? (century - 1) * 100 + 1 : century * 100;
-      if (year(row) == null || year(row) < start || year(row) > start + 99)
+      const [start, end] = centuryRange(Number(query.get("century")));
+      if (year(row) == null || finish(row) < start || year(row) > end)
         return false;
     }
     return true;
@@ -170,7 +214,9 @@ function list(data, state, type, query, admin = false) {
   found.sort((a, b) =>
     admin
       ? Number(b.id) - Number(a.id)
-      : ["events", "eras"].includes(type) || query.get("khans") === "true"
+      : ["events", "eras"].includes(type) ||
+          query.get("khans") === "true" ||
+          query.get("sort") === "chronology"
         ? (year(a) ?? Infinity) - (year(b) ?? Infinity) ||
           Number(a.id) - Number(b.id)
         : Number(a.id) - Number(b.id),
@@ -647,8 +693,26 @@ async function handle(data, state, path, options) {
   const [area, a, b, c] = parts;
   if (area === "health") return { status: "ok", storage: "browser" };
   if (area === "stats") return stats(data, state);
-  if (area === "options")
+  if (area === "options") {
+    const scope = query.get("type");
+    const available = {};
+    if (CONTENT.includes(scope)) {
+      const khanCategory = data.person_categories.find(
+        (c) => c.slug === "khans",
+      )?.id;
+      const items = rows(data, state, scope).filter(
+        (row) =>
+          query.get("khans") !== "true" || same(row.category_id, khanCategory),
+      );
+      available.eras = [
+        ...new Set(
+          items.filter((r) => r.era_id != null).map((r) => String(r.era_id)),
+        ),
+      ];
+      available.centuries = availableCenturies(items, scope);
+    }
     return {
+      available,
       eras: list(data, state, "eras", new URLSearchParams({ limit: 100 })).map(
         (r) => ({ id: r.id, title: r.title }),
       ),
@@ -673,6 +737,7 @@ async function handle(data, state, path, options) {
         ),
       ].sort(),
     };
+  }
   if (area === "content") {
     if (!CONTENT.includes(a)) error("Неизвестный раздел.");
     if (!b) return list(data, state, a, query);

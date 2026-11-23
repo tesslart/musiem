@@ -7,6 +7,14 @@ let questions = [],
   sequence = 0;
 const host = document.querySelector("#quiz"),
   resultHost = document.querySelector("#quizResult");
+function shuffled(items) {
+  const result = [...items];
+  for (let i = result.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [result[i], result[j]] = [result[j], result[i]];
+  }
+  return result;
+}
 async function load() {
   const current = ++sequence;
   quizId = document.querySelector("#quizSelect").value;
@@ -14,7 +22,7 @@ async function load() {
   resultHost.innerHTML = "";
   const result = await request(`/quiz?id=${quizId}`);
   if (current !== sequence) return;
-  questions = result;
+  questions = result.map((q) => ({ ...q, answers: shuffled(q.answers) }));
   host.innerHTML =
     questions
       .map(
@@ -29,12 +37,12 @@ async function submit() {
   const button = document.querySelector("#submitQuiz"),
     answers = {};
   for (const q of questions) {
-    const checked = document.querySelector(`input[name=q${q.id}]:checked`);
+    const checked = document.querySelector(`input[name="q${q.id}"]:checked`);
     if (!checked) {
       toast("Ответьте на все вопросы.");
       return;
     }
-    answers[q.id] = Number(checked.value);
+    answers[q.id] = checked.value;
   }
   button.disabled = true;
   try {

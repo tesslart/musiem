@@ -9,7 +9,7 @@ import {
   image,
   imageCredit,
 } from "./ui.js";
-import { buildFilters } from "./filters.js";
+import { buildFilters, initialOffset, syncFiltersToUrl } from "./filters.js";
 import { refreshAuth } from "./auth.js";
 refreshAuth();
 const host = document.querySelector("#timeline"),
@@ -22,10 +22,12 @@ async function load() {
   loading(host, "timeline");
   try {
     const query = readFilters();
-    query.set("limit", 12);
+    syncFiltersToUrl(form, offset, 12);
+    query.set("limit", 13);
     query.set("offset", offset);
-    const items = await request(`/timeline?${query}`);
+    const found = await request(`/timeline?${query}`);
     if (current !== sequence) return;
+    const items = found.slice(0, 12);
     host.removeAttribute("aria-busy");
     host.innerHTML =
       items
@@ -35,7 +37,7 @@ async function load() {
         )
         .join("") || '<div class="empty">События не найдены.</div>';
     document.querySelector("#previous").disabled = offset === 0;
-    document.querySelector("#next").disabled = items.length < 12;
+    document.querySelector("#next").disabled = found.length <= 12;
     document.querySelector("#pageNumber").textContent =
       `Страница ${offset / 12 + 1}`;
   } catch (e) {
@@ -45,6 +47,7 @@ async function load() {
 async function init() {
   loading(host, "timeline");
   readFilters = await buildFilters(form, "events");
+  offset = initialOffset(12);
   form.onsubmit = (e) => e.preventDefault();
   form.addEventListener(
     "input",

@@ -18,9 +18,21 @@ const params = new URLSearchParams(location.search),
   type = params.get("type"),
   slug = params.get("slug"),
   host = document.querySelector("#detail");
+function reviewComments(item) {
+  return (item.review_notes || [])
+    .map((note) => {
+      const safe = String(note).replace(/--+/g, "—").replace(/[<>]/g, "");
+      return `<!-- ПРОВЕРИТЬ: ${safe} -->`;
+    })
+    .join("");
+}
 async function load() {
   const item = await api.one(type, encodeURIComponent(slug));
   document.title = `${item.title || item.name} — Qazaq History`;
+  if (item.summary)
+    document
+      .querySelector('meta[name="description"]')
+      ?.setAttribute("content", String(item.summary).slice(0, 160));
   const text = (value) =>
     escapeHtml(value)
       .split("\n")
@@ -32,7 +44,7 @@ async function load() {
         `<section><h2>${escapeHtml(section.heading)}</h2>${text(section.body)}</section>`,
     )
     .join("");
-  host.innerHTML = `<a class="text-link" href="/catalog.html?type=${encodeURIComponent(type)}">← ${typeLabel(type)}: каталог</a><div class="detail-heading"><span class="badge">${typeLabel(type)}</span><h1>${escapeHtml(item.title || item.name)}</h1><p class="muted">${escapeHtml(period(item))}</p></div><div class="two-col"><article><p class="lead">${escapeHtml(item.summary)}</p>${text(item.description || item.biography)}${[
+  host.innerHTML = `${reviewComments(item)}<a class="text-link" href="/catalog.html?type=${encodeURIComponent(type)}">← ${typeLabel(type)}: каталог</a><div class="detail-heading"><span class="badge">${typeLabel(type)}</span><h1>${escapeHtml(item.title || item.name)}</h1><p class="muted">${escapeHtml(period(item))}</p></div><div class="two-col"><article><p class="lead">${escapeHtml(item.summary)}</p>${text(item.description || item.biography)}${[
     ["internal_policy", "Внутренняя политика"],
     ["foreign_policy", "Внешняя политика"],
     ["territories", "Территории"],
@@ -123,4 +135,12 @@ async function load() {
     }
   };
 }
-load().catch((e) => fail(host, e));
+load().catch((e) => {
+  if ([400, 404].includes(e.status)) {
+    const robots = document.createElement("meta");
+    robots.name = "robots";
+    robots.content = "noindex";
+    document.head.append(robots);
+  }
+  fail(host, e);
+});

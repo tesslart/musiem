@@ -8,7 +8,7 @@ import {
   image,
   imageCredit,
 } from "./ui.js";
-import { buildFilters } from "./filters.js";
+import { buildFilters, initialOffset, syncFiltersToUrl } from "./filters.js";
 import { refreshAuth } from "./auth.js";
 refreshAuth();
 let map,
@@ -21,10 +21,12 @@ const list = document.querySelector("#mapPlaces"),
 async function load() {
   const current = ++sequence;
   const query = readFilters();
-  query.set("limit", 24);
-  query.set("offset", offset);
-  const places = await api.list("locations", query.toString());
+  syncFiltersToUrl(form, offset, 24);
+  query.set("limit", 100);
+  query.set("offset", 0);
+  const allPlaces = await api.list("locations", query.toString());
   if (current !== sequence) return;
+  const places = allPlaces.slice(offset, offset + 24);
   markers?.clearLayers();
   list.innerHTML =
     places
@@ -34,7 +36,7 @@ async function load() {
       )
       .join("") || '<div class="empty">Места не найдены.</div>';
   const placeMarkers = new Map();
-  for (const place of places)
+  for (const place of allPlaces)
     if (map && place.latitude !== null && place.longitude !== null) {
       const marker = L.marker(
         [Number(place.latitude), Number(place.longitude)],
@@ -67,12 +69,13 @@ async function load() {
     };
   });
   document.querySelector("#previous").disabled = offset === 0;
-  document.querySelector("#next").disabled = places.length < 24;
+  document.querySelector("#next").disabled = offset + 24 >= allPlaces.length;
   document.querySelector("#pageNumber").textContent =
     `Страница ${offset / 24 + 1}`;
 }
 async function init() {
   readFilters = await buildFilters(form, "locations");
+  offset = initialOffset(24);
   form.onsubmit = (e) => e.preventDefault();
   if (window.L) {
     map = L.map("historyMap").setView([48, 67], 5);

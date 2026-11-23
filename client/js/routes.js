@@ -24,7 +24,7 @@ async function init() {
   }
   const route = await request(`/routes/${encodeURIComponent(slug)}`);
   host.classList.remove("grid");
-  host.innerHTML = `<a class="text-link" href="/routes.html">← Все маршруты</a><h2>${escapeHtml(route.title)}</h2>${image(route, "detail-cover", true)}${imageCredit(route)}<p>${escapeHtml(route.description)}</p><button id="saveRoute" class="btn primary">Сохранить маршрут</button><ol class="route-points">${route.points.map((p) => `<li class="panel">${image(p, "route-image")}${imageCredit(p)}<h3>${escapeHtml(p.title)}</h3><p>${escapeHtml(p.summary)}</p><a class="text-link" href="${detailLink("locations", p.slug)}">Открыть материал →</a> <a class="btn" href="/map.html?place=${encodeURIComponent(p.slug)}">На карте</a></li>`).join("")}</ol>`;
+  host.innerHTML = `<a class="text-link" href="/routes.html">← Все маршруты</a><h2>${escapeHtml(route.title)}</h2>${image(route, "detail-cover", true)}${imageCredit(route)}<p>${escapeHtml(route.description)}</p><button id="saveRoute" class="btn primary">Сохранить маршрут</button><ol class="route-points">${route.points.map((p) => `<li class="panel">${image(p, "route-image")}${imageCredit(p)}<h3>${escapeHtml(p.title)}</h3><p>${escapeHtml(p.summary)}</p><a class="text-link" href="${detailLink("locations", p.slug)}">Открыть материал →</a>${p.latitude != null && p.longitude != null ? ` <a class="btn" href="/map.html?place=${encodeURIComponent(p.slug)}">На карте</a>` : ""}</li>`).join("")}</ol>`;
   document.querySelector("#saveRoute").onclick = async () => {
     if (!token()) {
       toast("Войдите для сохранения маршрута.");
